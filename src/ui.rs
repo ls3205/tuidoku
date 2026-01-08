@@ -66,7 +66,7 @@ fn render_board(frame: &mut Frame, state: &mut AppState) {
     Block::bordered()
         .border_type(ratatui::widgets::BorderType::HeavyDoubleDashed)
         .fg(Color::Green)
-        .title("Input".to_span().into_centered_line())
+        .title(" Input ".to_span().into_centered_line())
         .render(area[0], frame.buffer_mut());
 
     // i swear to you the hardest part about learning a new frontend tool is figuring out how to
@@ -121,7 +121,7 @@ fn render_board(frame: &mut Frame, state: &mut AppState) {
     Block::bordered()
         .border_type(ratatui::widgets::BorderType::LightDoubleDashed)
         .fg(Color::default())
-        .title("Solution".to_span().into_centered_line())
+        .title(" Solution ".to_span().into_centered_line())
         .title_bottom(match state.sol_state {
             SolState::NULL => "".to_span().into_centered_line(),
             SolState::FOUND => " Solution Found "
